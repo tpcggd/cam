@@ -1,34 +1,34 @@
-姓名: 构建安装包
+name: Build APK
 
-在……之上:
-推:
-分支机构: [ "主要" ]
-workflow_dispatch:
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
 
-招聘:
-建立:
-run-on: ubuntu-最新
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-步骤:
-    - uses: 操作/结帐@v4
+    steps:
+    - uses: actions/checkout@v4
 
-    - 姓名: 设置JDK17
-uses: 操作/设置-java@v4
-和……一起:
-java版: '17'
-分布: 'temurin'
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
 
-    姓名 授予gradlew的执行权限: 授予gradlew的执行权限
-跑: cHMod+x gradlew
+    - name: Grant execute permission for gradlew
+      run: chmod +x gradlew
 
-    - 姓名: 生成渐变包装
-跑: G拉德尔拉德尔包装纸
+    - name: Generate Gradle Wrapper
+      run: gradle wrapper
 
-    - 姓名: 使用渐变生成
-跑: ./gradlew装配调试
+    - name: Build with Gradle
+      run: ./gradlew assembleDebug
 
-    - 姓名: 上传安装包
-uses: 操作/上载工件@v4
-和……一起:
-姓名: app-debug
-路径: app/build/outputs/apk/debug/app-debug.apk
+    - name: Upload APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: app-debug
+        path: app/build/outputs/apk/debug/app-debug.apk
