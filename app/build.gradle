@@ -1,0 +1,24 @@
+插件{id"com.android.application"的使用者可以使用 }
+
+Android{
+命名空间'com.jl.camoverlay'
+compileSdk34
+没有任何问题
+ApplicationID"com.jl.camoverlay"
+minSdk24
+targetSdk34
+版本代码1
+版本名称"1.0"
+    }
+}
+
+依赖关系{
+实施'androidx.appcompat:appcompat:1.6.1'
+实施对于"Android X. 摄像头: 摄像头核心:1.3.1"
+实施'androidx.camera:camera-camera2:1.3.1'
+实施'androidx.camera：相机生命周期：1.3.1'
+实施对于"Android X"的"摄像机:摄像机视图:1.3.1"
+实施'org.tensorflow:tensorflow-lite:2.14.0'
+实施org。TensorFlow:tensorflow-lite-support:0.4.4'
+实施没有任何其他消息.
+  }
