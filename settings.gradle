@@ -1,0 +1,16 @@
+pluginManagement{
+没有任何
+没有任何问题.
+美国中央国中央
+现在我们可以使用
+    }
+}
+dependencyResolutionManagement{
+repositoryMode.设置于一个RepositoryMode.fail_ON_PROJECT_REPOS)包括"：app")
+没有任何
+没有任何问题.
+美国中央
+    }
+}
+rootProject。姓名 = "CamOverlay"
+包括'：app'
